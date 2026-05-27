@@ -40,7 +40,7 @@ jobs:
     needs: prepare_build
     strategy:
       matrix:
-        device_name: [blazer]
+        device_name: [blazer, mustang]
         # device_name: [comet, komodo, caiman, husky, tangorpro, felix, cheetah, frankel, blazer, mustang]
 
     runs-on: ubuntu-latest
